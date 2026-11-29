@@ -1,0 +1,1 @@
+BAGZONE — GitHub Pages static preview. Upload all files and assets directory to repository root. Settings > Pages > Deploy from a branch > main / root. Demo only: no real authentication, checkout or database. Images and prices illustrative. Do not enter personal information.
